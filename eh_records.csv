@@ -1,0 +1,11 @@
+PatientID,Age,Gender,HasDiabetes,HasHypertension
+1,25.0,Male,1.0,0.0
+2,,Female,0.0,1.0
+3,200.0,Male,1.0,0.0
+4,40.0,,0.0,1.0
+5,55.0,Female,,0.0
+6,60.0,Male,1.0,
+7,,Female,0.0,1.0
+8,30.0,Female,1.0,0.0
+9,45.0,Male,0.0,1.0
+10,150.0,Male,1.0,0.0
